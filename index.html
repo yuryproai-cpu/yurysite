@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'none';">
+
+<!-- ЗАМЕНИТЕ: title и мета-описание под своё имя и специальность -->
+<title>Имя Фамилия — графический дизайнер и веб-разработчик</title>
+<meta name="description" content="Портфолио: логотипы, фирменный стиль и лендинги на HTML/CSS/JS под ключ.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= НАВИГАЦИЯ ================= -->
+<header class="nav">
+  <div class="container nav-inner">
+    <!-- ЗАМЕНИТЕ: своё имя в логотипе -->
+    <a class="logo" href="#top">Имя<span>.dev</span></a>
+    <nav class="nav-links" aria-label="Основная навигация">
+      <a href="#works">Работы</a>
+      <a href="#services">Услуги</a>
+      <a href="#about">Обо мне</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <!-- ЗАМЕНИТЕ: ссылка на ваш Telegram -->
+    <a class="btn" href="https://t.me/your_username" target="_blank" rel="noopener">Написать</a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<main id="top">
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Фриланс · Беларусь · удалённо</span>
+      <!-- ЗАМЕНИТЕ: имя и точная формулировка специализации -->
+      <h1>Графический дизайнер <span>и веб-разработчик</span></h1>
+      <p class="lead">Делаю логотипы, фирменный стиль и лендинги на HTML/CSS/JS под ключ: от идеи и макета до живого сайта, который можно открыть по ссылке.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#works">Смотреть работы</a>
+        <a class="btn ghost" href="#contacts">Связаться со мной</a>
+      </div>
+      <div class="skills-row">
+        <!-- ЗАМЕНИТЕ: оставьте только свои реальные навыки -->
+        <span class="chip">Figma</span>
+        <span class="chip">Adobe Illustrator</span>
+        <span class="chip">Photoshop</span>
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Git / GitHub Pages</span>
+        <span class="chip">Tilda</span>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>Что я делаю для клиента</h3>
+      <div class="hero-stat"><span>Логотип и фирменный стиль</span><b>дизайн</b></div>
+      <div class="hero-stat"><span>Лендинг на чистом коде</span><b>HTML · CSS · JS</b></div>
+      <div class="hero-stat"><span>Графика для соцсетей и рекламы</span><b>креативы</b></div>
+      <div class="hero-stat"><span>Правки и доработки сайтов</span><b>поддержка</b></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= РАБОТЫ ================= -->
+<section id="works">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Портфолио</div>
+      <h2>Избранные работы</h2>
+      <p>Три дизайн-проекта и три сайта. Каждая карточка — это демо-бриф: замените обложку и описание на свою работу по инструкции в kit.md.</p>
+    </div>
+    <div class="filters reveal" role="group" aria-label="Фильтр работ">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Все</button>
+      <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Дизайн</button>
+      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Сайты</button>
+    </div>
+    <div class="works-grid">
+
+      <!-- Карточка 1 -->
+      <article class="work-card reveal" data-cat="design">
+        <div class="work-thumb g1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.3 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8z"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Айдентика кофейни «Зерно»</h3>
+          <div class="tags"><span class="tag">Логотип</span><span class="tag">Фирменный стиль</span><span class="tag">Упаковка</span></div>
+          <p class="work-hint">ЗАМЕНИТЕ: обложку, 2–3 скриншота макета на стакане/визитке, ссылку на кейс Behance.</p>
+        </div>
+      </article>
+
+      <!-- Карточка 2 -->
+      <article class="work-card reveal" data-cat="web">
+        <div class="work-thumb g2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 12h6M8 15h4"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Лендинг маникюрной студии</h3>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Адаптив</span></div>
+          <p class="work-hint">ЗАМЕНИТЕ: скриншот десктопа + мобильной версии, ссылка на GitHub Pages.</p>
+        </div>
+      </article>
+
+      <!-- Карточка 3 -->
+      <article class="work-card reveal" data-cat="design">
+        <div class="work-thumb g3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M14 9h4M14 13h4M6 16l3-3 3 2"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Шаблоны постов для фитнес-клуба</h3>
+          <div class="tags"><span class="tag">SMM-графика</span><span class="tag">Баннеры</span><span class="tag">6 макетов</span></div>
+          <p class="work-hint">ЗАМЕНИТЕ: сетку из 6 постов одним изображением, указание форматов (1080×1080 / 1080×1920).</p>
+        </div>
+      </article>
+
+      <!-- Карточка 4 -->
+      <article class="work-card reveal" data-cat="web">
+        <div class="work-thumb g4">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Лендинг IT-курсов с анимацией</h3>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS-анимация</span></div>
+          <p class="work-hint">ЗАМЕНИТЕ: видео-гифку или скриншот анимации карточек, ссылку на демо-страницу.</p>
+        </div>
+      </article>
+
+      <!-- Карточка 5 -->
+      <article class="work-card reveal" data-cat="design">
+        <div class="work-thumb g5">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18" cy="17" r="2.4"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Логобук стартапа доставки еды</h3>
+          <div class="tags"><span class="tag">Логобук</span><span class="tag">Гайдлайны</span><span class="tag">Вектор</span></div>
+          <p class="work-hint">ЗАМЕНИТЕ: развороты гайдлайна: логотип, охранное поле, цвета, типографика.</p>
+        </div>
+      </article>
+
+      <!-- Карточка 6 -->
+      <article class="work-card reveal" data-cat="web">
+        <div class="work-thumb g6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v9h14v-9"/><path d="M10 19v-5h4v5"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Сайт-визитка риэлтора с формой заявки</h3>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS-форма</span></div>
+          <p class="work-hint">ЗАМЕНИТЕ: экран с карточкой объекта и формой, указание способа приёма заявок.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= УСЛУГИ ================= -->
+<section id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">Услуги</div>
+      <h2>Что можно заказать</h2>
+      <p>Фиксированные пакеты удобнее «сделать всё подряд»: клиент сразу видит результат и цену. Цены — стартовые, замените на свои.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4L7.5 16.8l.9-5L4.8 8.3l5-.7z"/></svg></div>
+        <h3>Логотипы и фирменный стиль</h3>
+        <p>Знак, цветовая пара, шрифты, макеты на визитке и соцсетях. 2–3 раунда правок.</p>
+        <span class="price">от $80</span>
+      </div>
+      <div class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="4" width="18" height="15" rx="2"/><path d="M3 8h18"/></svg></div>
+        <h3>Лендинги под ключ</h3>
+        <p>Дизайн + вёрстка на HTML/CSS/JS, адаптив под телефон, форма заявки. От макета до публикации.</p>
+        <span class="price">от $150</span>
+      </div>
+      <div class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M14 9h4M14 13h4"/></svg></div>
+        <h3>Графика для соцсетей</h3>
+        <p>Пакет постов и сторис, баннеры для рекламы, единый визуальный стиль аккаунта.</p>
+        <span class="price">пакет от $40</span>
+      </div>
+      <div class="service reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></div>
+        <h3>Правки и доработки сайтов</h3>
+        <p>Блоки на существующий сайт, адаптив, исправление ошибок, обновление текстов и картинок.</p>
+        <span class="price">от $20 / задача</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ОБО МНЕ ================= -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-text reveal">
+      <div class="kicker">Обо мне</div>
+      <h2 class="about-heading">Дизайн и код в одном проекте</h2>
+      <!-- ЗАМЕНИТЕ: 2 коротких абзаца о себе: кто вы, что любите делать, как работаете (сроки, правки, безопасная сделка) -->
+      <p>Я совмещаю два навыка: графический дизайн и разработку интерфейсов. Это значит, что логотип, макет и готовый сайт делает один человек — без потерь при передаче между дизайнером и верстальщиком.</p>
+      <p>Работаю через безопасную сделку, согласовываю этапы и даю правки после сдачи. Перед началом фиксирую объём, сроки и цену в переписке или коротком ТЗ.</p>
+    </div>
+    <div class="reveal">
+      <h3 class="about-subheading">Инструменты и навыки</h3>
+      <div class="tool-cloud">
+        <span class="chip">Figma</span>
+        <span class="chip">Adobe Illustrator</span>
+        <span class="chip">Adobe Photoshop</span>
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3 / Flexbox / Grid</span>
+        <span class="chip">JavaScript (ES6)</span>
+        <span class="chip">Git</span>
+        <span class="chip">GitHub Pages</span>
+        <span class="chip">Tilda</span>
+        <span class="chip">Адаптивная вёрстка</span>
+      </div>
+      <h3 class="about-subheading about-subheading--spaced">Как проходит работа</h3>
+      <div class="tool-cloud">
+        <span class="chip">1 · Бриф и пожелания</span>
+        <span class="chip">2 · Эскиз / структура</span>
+        <span class="chip">3 · Макет и правки</span>
+        <span class="chip">4 · Реализация и сдача</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= КОНТАКТЫ ================= -->
+<section id="contacts">
+  <div class="container">
+    <div class="contact-box reveal">
+      <h2>Обсудим ваш проект</h2>
+      <!-- ЗАМЕНИТЕ: текст оффера и реальные ссылки ниже -->
+      <p>Напишите, что нужно: логотип, лендинг или пакет графики — в течение дня пришлю варианты по срокам и цене.</p>
+      <div class="contact-links">
+        <a class="btn accent" href="https://t.me/your_username" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn" href="mailto:your@email.com">Email</a>
+        <a class="btn" href="https://www.behance.net/your_profile" target="_blank" rel="noopener">Behance</a>
+        <a class="btn" href="https://github.com/your_username" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">© <span id="year"></span> Имя Фамилия · Дизайн и веб-разработка · Беларусь</div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
