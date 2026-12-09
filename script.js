@@ -1,12 +1,7 @@
 'use strict';
 
-/* ==========================================================================
-   Портфолио — логика
-   ========================================================================== */
-
 (function () {
 
-  /** Фильтр работ */
   function initFilters() {
     const buttons = document.querySelectorAll('.filter-btn');
     const cards = document.querySelectorAll('.work-card');
@@ -32,12 +27,10 @@
     });
   }
 
-  /** Появление блоков при скролле */
   function initReveal() {
     const items = document.querySelectorAll('.reveal');
     if (!items.length) return;
 
-    // Фолбэк для старых браузеров и для reduced-motion
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!('IntersectionObserver' in window) || prefersReduced) {
       items.forEach((el) => el.classList.add('in'));
@@ -59,7 +52,6 @@
     items.forEach((el) => io.observe(el));
   }
 
-  /** Автоматический год в подвале */
   function initYear() {
     const el = document.getElementById('year');
     if (el) el.textContent = String(new Date().getFullYear());
