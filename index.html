@@ -57,19 +57,19 @@
         <a class="btn ghost" href="#contacts">Связаться со мной</a>
       </div>
       
-      <!-- Пилюли-фильтры -->
+      <!-- Пилюли -->
       <div class="skills-row">
         <button type="button" class="chip filter-chip" data-target="design">Логотипы и стиль</button>
         <button type="button" class="chip filter-chip" data-target="design">Иллюстрации</button>
         <button type="button" class="chip filter-chip" data-target="web">Сайты под ключ</button>
-        <button type="button" class="chip filter-chip" data-target="web">Рекламные ролики</button>
+        <!-- Перенастроено на скролл к прайсу и выбор услуги -->
+        <button type="button" class="chip filter-chip" data-service="Рекламные ролики">Рекламные ролики</button>
         <button type="button" class="chip filter-chip" data-target="design">Оформление соцсетей</button>
       </div>
     </div>
     
     <aside class="hero-card">
       <h3>Что я делаю для клиента</h3>
-      <!-- Теперь 3 услуги, без ИИ -->
       <div class="hero-stat" role="button" tabindex="0" data-service="Логотип и фирменный стиль">
         <span>Фирменная графика</span><b>лого, стиль, контент</b>
       </div>
@@ -94,7 +94,7 @@
     <div class="filters reveal" role="group" aria-label="Фильтр работ">
       <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Все</button>
       <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Графика</button>
-      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Сайты и видео</button>
+      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Сайты</button>
     </div>
     <div class="works-grid">
 
@@ -177,7 +177,6 @@
       <p>Точная смета фиксируется после короткого брифа и не меняется в процессе. Для клиентов из РФ и СНГ пересчет по курсу.</p>
     </div>
     
-    <!-- Сюда JS вставляет карточки -->
     <div class="services-grid" id="services-grid"></div>
     
     <div class="pricing-note reveal">
@@ -259,7 +258,6 @@
       <h2>Обсудим ваш проект</h2>
       <p>Это короткая заявка. Уточняющие вопросы задам в переписке — так быстрее, чем длинная анкета на сайте.</p>
       
-      <!-- Обновленная форма по ТЗ п. 7.7 -->
       <form id="contact-form" class="contact-form">
         <div class="form-row">
           <input type="text" id="name" placeholder="Ваше имя" required>
@@ -276,17 +274,20 @@
         
         <div class="form-row">
           <select id="budget">
-            <option value="Не указан">Бюджет</option>
+            <option value="Не указан">Бюджет (не указан)</option>
             <option value="до 500 BYN">до 500 BYN</option>
             <option value="500–1000 BYN">500–1000 BYN</option>
             <option value="1000–2000 BYN">1000–2000 BYN</option>
             <option value="2000+ BYN">2000+ BYN</option>
             <option value="Нужен расчёт">Нужен расчёт</option>
           </select>
-          <input type="text" id="comment" placeholder="Ссылки на референсы (если есть)">
+          <!-- Заменено на textarea -->
+          <textarea id="comment" rows="2" placeholder="Ссылки на референсы и доп. детали"></textarea>
         </div>
         
-        <button type="submit" class="btn">Отправить заявку в Telegram</button>
+        <button type="submit" class="btn">Отправить в Telegram</button>
+        <!-- Запасная кнопка копирования -->
+        <button type="button" id="copy-request" class="btn ghost" style="margin-top: 8px;">Скопировать текст заявки</button>
       </form>
 
       <div class="contact-links" style="margin-top: 24px; border-top: 1px solid var(--line); padding-top: 24px;">

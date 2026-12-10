@@ -1,7 +1,7 @@
 'use strict';
 
 // ==========================================
-// 1. ДАННЫЕ ДЛЯ ЦЕН (Меняй цены только здесь)
+// 1. ДАННЫЕ ДЛЯ ЦЕН
 // ==========================================
 const PRICE_GROUPS = [
   {
@@ -45,7 +45,7 @@ const PRICE_GROUPS = [
 (function () {
 
   // ==========================================
-  // 2. РЕНДЕР КАРТОЧЕК ЦЕН ИЗ МАССИВА
+  // 2. РЕНДЕР КАРТОЧЕК ЦЕН
   // ==========================================
   function renderPrices() {
     const container = document.getElementById('services-grid');
@@ -113,13 +113,28 @@ const PRICE_GROUPS = [
       });
     });
 
-    // Клики по пилюлям в Hero
     const heroChips = document.querySelectorAll('.filter-chip');
+    const serviceSelect = document.getElementById('service');
+
     heroChips.forEach(chip => {
       chip.addEventListener('click', () => {
-        const targetFilter = chip.dataset.target;
-        applyFilter(targetFilter);
-        document.getElementById('works').scrollIntoView({ behavior: 'smooth' });
+        // Если это фильтр
+        if (chip.dataset.target) {
+          applyFilter(chip.dataset.target);
+          document.getElementById('works').scrollIntoView({ behavior: 'smooth' });
+        } 
+        // Если это выбор услуги (Рекламные ролики)
+        else if (chip.dataset.service) {
+          const serviceName = chip.dataset.service;
+          if (serviceSelect && serviceName) {
+            Array.from(serviceSelect.options).forEach(opt => {
+              if (opt.value === serviceName || opt.text.includes(serviceName)) {
+                serviceSelect.value = opt.value;
+              }
+            });
+          }
+          document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+        }
       });
     });
   }
@@ -129,7 +144,7 @@ const PRICE_GROUPS = [
     const serviceSelect = document.getElementById('service');
     
     stats.forEach(stat => {
-      stat.addEventListener('click', () => {
+      const action = () => {
         const serviceName = stat.dataset.service;
         if (serviceSelect && serviceName) {
           Array.from(serviceSelect.options).forEach(opt => {
@@ -139,6 +154,17 @@ const PRICE_GROUPS = [
           });
         }
         document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
+      };
+
+      // Клик мышью
+      stat.addEventListener('click', action);
+      
+      // Клавиатурная доступность (Enter / Space)
+      stat.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          action();
+        }
       });
     });
   }
@@ -185,39 +211,75 @@ const PRICE_GROUPS = [
     });
   }
 
+  // ==========================================
+  // 4. ФОРМА И СБОРКА ТЕКСТА
+  // ==========================================
+  function buildRequestText() {
+    const name = document.getElementById('name').value.trim();
+    const service = document.getElementById('service').value;
+    const niche = document.getElementById('niche').value.trim();
+    const budget = document.getElementById('budget').value;
+    const comment = document.getElementById('comment').value.trim();
+
+    if (!name || !service || !niche) {
+      return null; // Не прошло валидацию
+    }
+
+    let text = `Здравствуйте!\n`;
+    text += `Имя: ${name}\n`;
+    text += `Услуга: ${service}\n`;
+    text += `Задача и ниша: ${niche}\n`;
+    
+    // Проверка, чтобы "Не указан" не попадал в текст
+    if (budget && budget !== 'Не указан' && budget !== '') {
+      text += `Бюджет: ${budget}\n`;
+    }
+    
+    if (comment) {
+      text += `Референсы/Комментарий: ${comment}\n`;
+    }
+    text += `\nПрошу примерную смету и сроки.`;
+
+    return text;
+  }
+
   function initContactForm() {
     const form = document.getElementById('contact-form');
     if (!form) return;
 
+    // Отправка в Telegram
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       
-      const name = document.getElementById('name').value.trim();
-      const service = document.getElementById('service').value;
-      const niche = document.getElementById('niche').value.trim();
-      const budget = document.getElementById('budget').value;
-      const comment = document.getElementById('comment').value.trim();
-
-      if (!name || !service || !niche) {
+      const text = buildRequestText();
+      if (!text) {
         alert('Пожалуйста, заполните обязательные поля: Имя, Услуга, Ниша.');
         return;
       }
 
-      // Шаблон сообщения из ТЗ
-      let text = `Здравствуйте!\n`;
-      text += `Имя: ${name}\n`;
-      text += `Услуга: ${service}\n`;
-      text += `Задача и ниша: ${niche}\n`;
-      text += `Бюджет: ${budget}\n`;
-      if (comment) {
-        text += `Референсы/Комментарий: ${comment}\n`;
-      }
-      text += `\nПрошу примерную смету и сроки.`;
-
       const tgUrl = `https://t.me/Yury_yurlov?text=${encodeURIComponent(text)}`;
       window.open(tgUrl, '_blank');
-      form.reset();
     });
+
+    // Кнопка копирования текста
+    const copyBtn = document.getElementById('copy-request');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        const text = buildRequestText();
+        if (!text) {
+          alert('Пожалуйста, заполните обязательные поля: Имя, Услуга, Ниша.');
+          return;
+        }
+        
+        try {
+          await navigator.clipboard.writeText(text);
+          alert('Текст скопирован! Вставьте его в Telegram или Email.');
+        } catch (err) {
+          // Запасной вариант для старых браузеров
+          prompt('Скопируйте текст вручную:', text);
+        }
+      });
+    }
   }
 
   document.addEventListener('DOMContentLoaded', () => {
