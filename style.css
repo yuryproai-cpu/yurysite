@@ -77,7 +77,6 @@ header.nav{
 /* ===== Hero ===== */
 .hero{padding:56px 0}
 
-/* Изменения в аватарке */
 .hero-avatar {
   width: 140px;
   height: 140px;
@@ -86,7 +85,7 @@ header.nav{
   border: 3px solid var(--accent);
   box-shadow: 0 0 30px rgba(0, 255, 102, 0.3);
   transition: transform 0.3s ease;
-  margin-bottom: 24px; /* Отступ снизу до статуса */
+  margin-bottom: 24px; 
 }
 .hero-avatar:hover {
   transform: scale(1.05);
@@ -130,7 +129,7 @@ header.nav{
 .hero-card h3{font-family:'Unbounded',sans-serif;font-size:13px;color:var(--accent);font-weight:800;margin-bottom:16px;text-transform:uppercase;letter-spacing: 0.05em;}
 .hero-stat{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--line);font-size:14px}
 .hero-stat:last-child{border-bottom:0}
-.hero-stat b{font-weight:600;color:var(--ink)}
+.hero-stat b{font-weight:600;color:var(--ink); text-align: right; margin-left: 10px;}
 
 @media(max-width:860px){
   .hero-grid{grid-template-columns:1fr}
@@ -232,6 +231,8 @@ section{padding:56px 0}
   border-radius:var(--radius);
   padding:24px;
   transition: border-color 0.2s;
+  display: flex;
+  flex-direction: column;
 }
 .service:hover { border-color: var(--accent); }
 
@@ -248,6 +249,32 @@ section{padding:56px 0}
 .service .icon svg{width:22px;height:22px;stroke:var(--accent)}
 .service h3{font-family:'Unbounded',sans-serif;font-size:14px;font-weight:800;margin-bottom:8px; line-height: 1.4;}
 .service p{font-size:14px;color:var(--muted); line-height: 1.5;}
+
+/* Стили для списков в услугах */
+.service ul.points {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  flex-grow: 1; 
+}
+.service ul.points li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+.service ul.points li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
 .service .price{
   display:inline-block;
   margin-top:14px;
