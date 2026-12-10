@@ -57,7 +57,6 @@ const PRICE_GROUPS = [
       group.items.forEach(item => {
         const isConstructor = item.constructor ? ' <span style="font-size:10px;color:#9ba3af;display:block;margin-bottom:8px;">(тариф платформы оплачивается отдельно)</span>' : '';
         
-        // Формируем список "Что входит"
         const includesList = item.includes.map(inc => `<li>${inc}</li>`).join('');
         
         html += `
@@ -77,7 +76,6 @@ const PRICE_GROUPS = [
 
     container.innerHTML = html;
     
-    // Перезапускаем анимацию появления для новых элементов
     initReveal();
   }
 
@@ -89,7 +87,6 @@ const PRICE_GROUPS = [
     const cards = document.querySelectorAll('.work-card');
     const buttons = document.querySelectorAll('.filter-btn');
     
-    // Обновляем кнопки
     buttons.forEach(btn => {
       if (btn.dataset.filter === filter) {
         btn.classList.add('active');
@@ -100,7 +97,6 @@ const PRICE_GROUPS = [
       }
     });
 
-    // Обновляем карточки
     cards.forEach((card) => {
       const show = filter === 'all' || card.dataset.cat === filter;
       card.classList.toggle('hidden', !show);
@@ -123,8 +119,6 @@ const PRICE_GROUPS = [
       chip.addEventListener('click', () => {
         const targetFilter = chip.dataset.target;
         applyFilter(targetFilter);
-        
-        // Плавный скролл к работам
         document.getElementById('works').scrollIntoView({ behavior: 'smooth' });
       });
     });
@@ -138,14 +132,12 @@ const PRICE_GROUPS = [
       stat.addEventListener('click', () => {
         const serviceName = stat.dataset.service;
         if (serviceSelect && serviceName) {
-          // Ищем опцию с таким текстом или значением
           Array.from(serviceSelect.options).forEach(opt => {
-            if (opt.value.includes(serviceName) || opt.text.includes(serviceName)) {
+            if (opt.value === serviceName || opt.text.includes(serviceName)) {
               serviceSelect.value = opt.value;
             }
           });
         }
-        // Скролл к ценам
         document.getElementById('services').scrollIntoView({ behavior: 'smooth' });
       });
     });
@@ -202,21 +194,25 @@ const PRICE_GROUPS = [
       
       const name = document.getElementById('name').value.trim();
       const service = document.getElementById('service').value;
+      const niche = document.getElementById('niche').value.trim();
       const budget = document.getElementById('budget').value;
       const comment = document.getElementById('comment').value.trim();
 
-      if (!name) {
-        alert('Пожалуйста, введите ваше имя.');
+      if (!name || !service || !niche) {
+        alert('Пожалуйста, заполните обязательные поля: Имя, Услуга, Ниша.');
         return;
       }
 
-      let text = `Привет, Юрий! Меня зовут ${name}.\n\n`;
-      text += `Интересует услуга: ${service}.\n`;
-      text += `Бюджет: ${budget}.\n`;
+      // Шаблон сообщения из ТЗ
+      let text = `Здравствуйте!\n`;
+      text += `Имя: ${name}\n`;
+      text += `Услуга: ${service}\n`;
+      text += `Задача и ниша: ${niche}\n`;
+      text += `Бюджет: ${budget}\n`;
       if (comment) {
-        text += `Комментарий: ${comment}\n`;
+        text += `Референсы/Комментарий: ${comment}\n`;
       }
-      text += `\nСвяжитесь со мной, пожалуйста.`;
+      text += `\nПрошу примерную смету и сроки.`;
 
       const tgUrl = `https://t.me/Yury_yurlov?text=${encodeURIComponent(text)}`;
       window.open(tgUrl, '_blank');
@@ -225,7 +221,7 @@ const PRICE_GROUPS = [
   }
 
   document.addEventListener('DOMContentLoaded', () => {
-    renderPrices(); // Сначала рендерим цены
+    renderPrices();
     initFilters();
     initHeroStats();
     initReveal();

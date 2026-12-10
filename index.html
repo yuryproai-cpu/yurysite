@@ -69,17 +69,15 @@
     
     <aside class="hero-card">
       <h3>Что я делаю для клиента</h3>
-      <div class="hero-stat" role="button" tabindex="0" data-service="Логотип и графика">
+      <!-- Теперь 3 услуги, без ИИ -->
+      <div class="hero-stat" role="button" tabindex="0" data-service="Логотип и фирменный стиль">
         <span>Фирменная графика</span><b>лого, стиль, контент</b>
       </div>
-      <div class="hero-stat" role="button" tabindex="0" data-service="Сайт под ключ">
+      <div class="hero-stat" role="button" tabindex="0" data-service="Сайты под ключ">
         <span>Сайт под ключ</span><b>макет и страница</b>
       </div>
-      <div class="hero-stat" role="button" tabindex="0" data-service="Рекламное видео">
+      <div class="hero-stat" role="button" tabindex="0" data-service="Рекламные ролики">
         <span>Рекламное видео</span><b>ролики и монтаж</b>
-      </div>
-      <div class="hero-stat" role="button" tabindex="0" data-service="ИИ-визуал">
-        <span>ИИ-визуал</span><b>генерация и обработка</b>
       </div>
     </aside>
   </div>
@@ -179,7 +177,7 @@
       <p>Точная смета фиксируется после короткого брифа и не меняется в процессе. Для клиентов из РФ и СНГ пересчет по курсу.</p>
     </div>
     
-    <!-- Сюда JS будет вставлять карточки из массива PRICE_GROUPS -->
+    <!-- Сюда JS вставляет карточки -->
     <div class="services-grid" id="services-grid"></div>
     
     <div class="pricing-note reveal">
@@ -259,30 +257,36 @@
   <div class="container">
     <div class="contact-box reveal">
       <h2>Обсудим ваш проект</h2>
-      <p>Заполните форму, и я перезвоню или напишу вам в Telegram.</p>
+      <p>Это короткая заявка. Уточняющие вопросы задам в переписке — так быстрее, чем длинная анкета на сайте.</p>
       
+      <!-- Обновленная форма по ТЗ п. 7.7 -->
       <form id="contact-form" class="contact-form">
         <div class="form-row">
           <input type="text" id="name" placeholder="Ваше имя" required>
-          <select id="service">
-            <option value="Логотип и графика">Логотип и графика</option>
-            <option value="Сайт под ключ">Сайт под ключ</option>
-            <option value="Рекламное видео">Рекламное видео</option>
-            <option value="ИИ-визуал">ИИ-визуал</option>
+          <select id="service" required>
+            <option value="" disabled selected>Выберите услугу</option>
+            <option value="Логотип и фирменный стиль">Логотип и фирменный стиль</option>
+            <option value="Сайты под ключ">Сайты под ключ</option>
+            <option value="Рекламные ролики">Рекламные ролики</option>
             <option value="Другое">Другое</option>
           </select>
         </div>
+        
+        <textarea id="niche" placeholder="Чем занимаетесь и что хотите получить" required></textarea>
+        
         <div class="form-row">
           <select id="budget">
-            <option value="Бюджет не указан">Бюджет</option>
+            <option value="Не указан">Бюджет</option>
             <option value="до 500 BYN">до 500 BYN</option>
             <option value="500–1000 BYN">500–1000 BYN</option>
             <option value="1000–2000 BYN">1000–2000 BYN</option>
             <option value="2000+ BYN">2000+ BYN</option>
+            <option value="Нужен расчёт">Нужен расчёт</option>
           </select>
-          <input type="text" id="comment" placeholder="Пара слов о задаче">
+          <input type="text" id="comment" placeholder="Ссылки на референсы (если есть)">
         </div>
-        <button type="submit" class="btn">Отправить в Telegram</button>
+        
+        <button type="submit" class="btn">Отправить заявку в Telegram</button>
       </form>
 
       <div class="contact-links" style="margin-top: 24px; border-top: 1px solid var(--line); padding-top: 24px;">
