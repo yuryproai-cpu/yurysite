@@ -57,10 +57,61 @@
     if (el) el.textContent = String(new Date().getFullYear());
   }
 
+  // FAQ Аккордеон
+  function initFAQ() {
+    const items = document.querySelectorAll('.faq-item');
+    items.forEach(item => {
+      const btn = item.querySelector('.faq-question');
+      btn.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        // Закрыть все остальные
+        items.forEach(i => i.classList.remove('active'));
+        // Открыть текущий, если он был закрыт
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+  }
+
+  // Форма заявки (без бэкенда)
+  function initContactForm() {
+    const form = document.getElementById('contact-form');
+    if (!form) return;
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      
+      const name = document.getElementById('name').value.trim();
+      const service = document.getElementById('service').value;
+      const budget = document.getElementById('budget').value;
+      const comment = document.getElementById('comment').value.trim();
+
+      if (!name) {
+        alert('Пожалуйста, введите ваше имя.');
+        return;
+      }
+
+      let text = `Привет, Юрий! Меня зовут ${name}.\n\n`;
+      text += `Интересует услуга: ${service}.\n`;
+      text += `Бюджет: ${budget}.\n`;
+      if (comment) {
+        text += `Комментарий: ${comment}\n`;
+      }
+      text += `\nСвяжитесь со мной, пожалуйста.`;
+
+      const tgUrl = `https://t.me/Yury_yurlov?text=${encodeURIComponent(text)}`;
+      window.open(tgUrl, '_blank');
+      form.reset();
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initFilters();
     initReveal();
     initYear();
+    initFAQ();
+    initContactForm();
   });
 
 })();
