@@ -1,310 +1,363 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'none';">
-
-<title>Юрий Юрлов PRO.Ai — Графика, сайты и видео</title>
-<meta name="description" content="Фирменная графика, сайты под ключ и рекламные ролики в едином стиле. Цены в BYN, исходники ваши, без скрытых абонплат.">
-
-<meta property="og:title" content="Юрий Юрлов PRO.Ai — Графика, сайты и видео">
-<meta property="og:description" content="Создаю логотипы, сайты под ключ и рекламные ролики. Быстро, с исходными файлами и без абонплат.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://yuryproai.online/">
-<meta property="og:image" content="https://yuryproai.online/assets/avatar.png">
-
-<link rel="icon" href="assets/avatar.png" type="image/png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dongfeng в Беларуси — гибриды, электромобили и коммерческий транспорт</title>
+  <meta name="description" content="Демонстрационный прототип витрины дилера Dongfeng: модели, финансовые программы, 14 автоцентров, сервис и заявка на тест-драйв.">
+  <meta property="og:title" content="Dongfeng в Беларуси — концепт витрины">
+  <meta property="og:description" content="Модели, финансы, автоцентры, сервис и заявка. Статический прототип витрины дилера Dongfeng.">
+  <meta property="og:image" content="assets/images/og-1200x630.webp">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "Dongfeng Belarus",
+    "telephone": "+375-44-591-00-00",
+    "areaServed": "BY"
+  }
+  </script>
 </head>
 <body>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute" focusable="false">
+    <defs>
+      <symbol id="icon-credit" viewBox="0 0 24 24">
+        <rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M3 10h18" stroke="currentColor" stroke-width="2"/>
+      </symbol>
+      <symbol id="icon-leasing" viewBox="0 0 24 24">
+        <path d="M4 20h16M6 20V9l6-4 6 4v11M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2"/>
+      </symbol>
+      <symbol id="icon-key" viewBox="0 0 24 24">
+        <circle cx="8" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M11 11l9 9M17 17l3-3M19 19l2-2" fill="none" stroke="currentColor" stroke-width="2"/>
+      </symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-wrench" viewBox="0 0 24 24">
+        <path d="M14 6l4 4-8 8H6v-4l8-8zM4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-parts" viewBox="0 0 24 24">
+        <rect x="3" y="7" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M12 11v4M10 13h4" stroke="currentColor" stroke-width="2"/>
+      </symbol>
+      <symbol id="icon-tradein" viewBox="0 0 24 24">
+        <path d="M4 9h12l-3-3M20 15H8l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-map" viewBox="0 0 24 24">
+        <path d="M12 22s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <path d="M5 4h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-telegram" viewBox="0 0 24 24">
+        <path d="M22 3L2 11l6 2 2 6 3-4 5 4 4-16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-viber" viewBox="0 0 24 24">
+        <path d="M7 4h10a3 3 0 013 3v8a3 3 0 01-3 3h-4l-4 3v-3H7a3 3 0 01-3-3V7a3 3 0 013-3z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M9 9c1 2 2 3 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-youtube" viewBox="0 0 24 24">
+        <path d="M23 12s0-3.5-.5-5a2.7 2.7 0 00-1.9-1.9C18.9 4.5 12 4.5 12 4.5s-6.9 0-8.6.6A2.7 2.7 0 001.5 7C1 8.5 1 12 1 12s0 3.5.5 5a2.7 2.7 0 001.9 1.9c1.7.6 8.6.6 8.6.6s6.9 0 8.6-.6a2.7 2.7 0 001.9-1.9c.5-1.5.5-5 .5-5z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M10 15.5v-7l6 3.5-6 3.5z" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-tiktok" viewBox="0 0 24 24">
+        <path d="M16 3v3.2a5 5 0 003.7 4.8V14a8 8 0 01-3.8-1v4.5a5.3 5.3 0 11-5.3-5.3c.3 0 .6 0 .9.1V15a2 2 0 102 2V3z" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-body" viewBox="0 0 24 24">
+        <path d="M3 16l2-5h14l2 5v3H3v-3zM5 16h14" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="7" cy="19" r="1.5" fill="currentColor"/>
+        <circle cx="17" cy="19" r="1.5" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-sparkle" viewBox="0 0 24 24">
+        <path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M19 17l.9 2.1L22 20l-2.1.9L19 23l-.9-2.1L16 20l2.1-.9L19 17z" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24">
+        <path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4-3.9-3.8 5.4-.8L12 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
 
-<!-- ================= НАВИГАЦИЯ ================= -->
-<header class="nav">
-  <div class="container nav-inner">
-    <a class="logo" href="#top">Юрий Юрлов <span>PRO.Ai</span></a>
-    <nav class="nav-links" aria-label="Основная навигация">
-      <a href="#works">Работы</a>
-      <a href="#services">Услуги и цены</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contacts">Контакты</a>
-    </nav>
-    <a class="btn" href="https://t.me/Yury_yurlov?text=Здравствуйте!%20Хочу%20обсудить%20проект." target="_blank" rel="noopener">Написать</a>
-  </div>
-</header>
-
-<!-- ================= HERO ================= -->
-<main id="top">
-<section class="hero">
-  <div class="container hero-grid">
-    
-    <div class="hero-text">
-      <img src="assets/avatar.png" alt="Юрий Юрлов" class="hero-avatar">
-      
-      <span class="eyebrow">Фриланс · Беларусь · удалённо</span>
-      
-      <h1>Графика и сайты <br><span>для вашего бизнеса</span></h1>
-      
-      <p class="lead">Делаю логотипы и фирменный стиль, собираю сайты под ключ и короткие рекламные ролики. Быстро, с исходными файлами для вас; для сайтов на своём коде ежемесячной платы нет.</p>
-      
-      <div class="hero-cta">
-        <a class="btn" href="#works">Смотреть работы</a>
-        <a class="btn ghost" href="#contacts">Связаться со мной</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="#hero" aria-label="Dongfeng — на главную">
+        <img src="assets/press/logo-dongfeng.png" alt="Dongfeng">
+      </a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#models">Модели</a></li>
+          <li><a href="#finance">Финансы</a></li>
+          <li><a href="#dealers">Автоцентры</a></li>
+          <li><a href="#service">Сервис</a></li>
+          <li><a href="#trust">Новости</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="phone-link" href="tel:+375445910000">
+          <svg aria-hidden="true"><use href="#icon-phone"/></svg>
+          <span>+375 (44) 591-00-00</span>
+        </a>
+        <a class="btn btn-primary" href="#contacts">Тест-драйв</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileNav">Меню</button>
       </div>
-      
-      <!-- Пилюли -->
-      <div class="skills-row">
-        <button type="button" class="chip filter-chip" data-target="design">Логотипы и стиль</button>
-        <button type="button" class="chip filter-chip" data-target="design">Иллюстрации</button>
-        <button type="button" class="chip filter-chip" data-target="web">Сайты под ключ</button>
-        <!-- Перенастроено на скролл к прайсу и выбор услуги -->
-        <button type="button" class="chip filter-chip" data-service="Рекламные ролики">Рекламные ролики</button>
-        <button type="button" class="chip filter-chip" data-target="design">Оформление соцсетей</button>
-      </div>
     </div>
-    
-    <aside class="hero-card">
-      <h3>Что я делаю для клиента</h3>
-      <div class="hero-stat" role="button" tabindex="0" data-service="Логотип и фирменный стиль">
-        <span>Фирменная графика</span><b>лого, стиль, контент</b>
-      </div>
-      <div class="hero-stat" role="button" tabindex="0" data-service="Сайты под ключ">
-        <span>Сайт под ключ</span><b>макет и страница</b>
-      </div>
-      <div class="hero-stat" role="button" tabindex="0" data-service="Рекламные ролики">
-        <span>Рекламное видео</span><b>ролики и монтаж</b>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<!-- ================= РАБОТЫ ================= -->
-<section id="works">
-  <div class="container">
-    <div class="sec-head reveal">
-      <div class="kicker">Портфолио</div>
-      <h2>Избранные работы</h2>
-      <p>Три направления: графика, сайты и видео. Каждая карточка ведёт на кейс.</p>
-    </div>
-    <div class="filters reveal" role="group" aria-label="Фильтр работ">
-      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Все</button>
-      <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Графика</button>
-      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Сайты</button>
-    </div>
-    <div class="works-grid">
-
-      <article class="work-card reveal" data-cat="design">
-        <div class="work-thumb g1">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.3 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8z"/></svg>
-        </div>
-        <div class="work-body">
-          <h3>Айдентика кофейни «Зерно»</h3>
-          <div class="tags"><span class="tag">Логотип</span><span class="tag">Фирменный стиль</span><span class="tag">Упаковка</span></div>
-          <p class="work-hint">Логотип, фирменные цвета и макет упаковки.</p>
-        </div>
-      </article>
-
-      <article class="work-card reveal" data-cat="web">
-        <div class="work-thumb g2">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 12h6M8 15h4"/></svg>
-        </div>
-        <div class="work-body">
-          <h3>Промо-страница автосалона</h3>
-          <div class="tags"><span class="tag">Дизайн страницы</span><span class="tag">Адаптив</span><span class="tag">Каталог авто</span></div>
-          <p class="work-hint">Структура, макет и готовая страница для автодилера.</p>
-        </div>
-      </article>
-
-      <article class="work-card reveal" data-cat="design">
-        <div class="work-thumb g3">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M14 9h4M14 13h4M6 16l3-3 3 2"/></svg>
-        </div>
-        <div class="work-body">
-          <h3>Графика для соцсетей</h3>
-          <div class="tags"><span class="tag">Посты</span><span class="tag">Сторис</span><span class="tag">Баннеры</span></div>
-          <p class="work-hint">Единые макеты публикаций бренда.</p>
-        </div>
-      </article>
-
-      <article class="work-card reveal" data-cat="web">
-        <div class="work-thumb g4">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>
-        </div>
-        <div class="work-body">
-          <h3>Промо-страница курсов</h3>
-          <div class="tags"><span class="tag">Дизайн</span><span class="tag">Тарифы</span><span class="tag">Интерактив</span></div>
-          <p class="work-hint">Сценарий страницы и блоки под задачу.</p>
-        </div>
-      </article>
-
-      <article class="work-card reveal" data-cat="design">
-        <div class="work-thumb g5">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18" cy="17" r="2.4"/></svg>
-        </div>
-        <div class="work-body">
-          <h3>Логобук бренда доставки</h3>
-          <div class="tags"><span class="tag">Логобук</span><span class="tag">Гайдлайны</span><span class="tag">Палитра</span></div>
-          <p class="work-hint">Правила использования знака и цвета.</p>
-        </div>
-      </article>
-
-      <article class="work-card reveal" data-cat="web">
-        <div class="work-thumb g6">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v9h14v-9"/><path d="M10 19v-5h4v5"/></svg>
-        </div>
-        <div class="work-body">
-          <h3>Сайт специалиста</h3>
-          <div class="tags"><span class="tag">Профиль</span><span class="tag">Карточки</span><span class="tag">Заявка</span></div>
-          <p class="work-hint">Страница с карточками и обращением клиента.</p>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ================= УСЛУГИ ================= -->
-<section id="services">
-  <div class="container">
-    <div class="sec-head reveal">
-      <div class="kicker">Услуги и цены</div>
-      <h2>Что можно заказать</h2>
-      <p>Точная смета фиксируется после короткого брифа и не меняется в процессе. Для клиентов из РФ и СНГ пересчет по курсу.</p>
-    </div>
-    
-    <div class="services-grid" id="services-grid"></div>
-    
-    <div class="pricing-note reveal">
-      <p>Предоплата 30%, остаток перед запуском. Исходные файлы и код передаются вам. Хостинг и домен оплачиваются напрямую. Срочная работа — коэффициент ×1.5.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= ОБО МНЕ ================= -->
-<section id="about">
-  <div class="container about-grid">
-    <div class="about-text reveal">
-      <div class="kicker">Обо мне</div>
-      <h2 class="about-heading">Что я делаю</h2>
-      <p>Объединяю три направления вокруг одного бренда: графику, сайты и видео. Логотип, страница и рекламные материалы выглядят как единая система, а не работа трёх разных исполнителей.</p>
-      <p>Работаю по брифу: до старта согласую структуру, объём и сроки, показываю промежуточные версии и вношу правки после сдачи. Задачи веду удалённо.</p>
-    </div>
-    <div class="reveal">
-      <h3 class="about-subheading">Что подготовить к заказу</h3>
-      <ul class="prep-list">
-        <li>Чем вы занимаетесь и где работаете</li>
-        <li>Цель: заявки, продажи, узнаваемость</li>
-        <li>2–3 сайта-референса по стилю</li>
-        <li>Материалы: лого, фото, тексты</li>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <ul>
+        <li><a href="#models">Модели</a></li>
+        <li><a href="#finance">Финансы</a></li>
+        <li><a href="#dealers">Автоцентры</a></li>
+        <li><a href="#service">Сервис</a></li>
+        <li><a href="#trust">Новости</a></li>
+        <li><a href="#contacts">Тест-драйв</a></li>
       </ul>
-      
-      <h3 class="about-subheading about-subheading--spaced">Как проходит работа</h3>
-      <ol class="steps-list">
-        <li><span>1</span> Бриф и пожелания</li>
-        <li><span>2</span> Структура и референсы</li>
-        <li><span>3</span> Эскиз и макет</li>
-        <li><span>4</span> Реализация и сдача</li>
-      </ol>
-    </div>
-  </div>
-</section>
+    </nav>
+  </header>
 
-<!-- ================= FAQ ================= -->
-<section id="faq">
-  <div class="container">
-    <div class="sec-head reveal">
-      <div class="kicker">FAQ</div>
-      <h2>Частые вопросы</h2>
-      <p>Ответы на вопросы, которые возникают чаще всего.</p>
-    </div>
-    <div class="faq-grid reveal">
-      <div class="faq-item">
-        <button type="button" class="faq-question">Сколько стоит логотип? <span>+</span></button>
-        <div class="faq-answer"><p>От 180 BYN за базовую концепцию, 350 BYN за пакет из трёх вариантов с правками и файлами. Фирменный стиль — от 700 BYN.</p></div>
-      </div>
-      <div class="faq-item">
-        <button type="button" class="faq-question">Что входит в цену сайта? <span>+</span></button>
-        <div class="faq-answer"><p>Структура и дизайн, адаптив под телефон, тексты под вашу нишу, форма заявок, базовая поисковая оптимизация и раунды правок. Инструкция по самостоятельным изменениям включена.</p></div>
-      </div>
-      <div class="faq-item">
-        <button type="button" class="faq-question">Что оплачивается отдельно? <span>+</span></button>
-        <div class="faq-answer"><p>Регистрация домена и хостинг (вы оплачиваете их напрямую), ежемесячная поддержка после запуска, интернет-магазины и сложный функционал, дополнительные раунды правок.</p></div>
-      </div>
-      <div class="faq-item">
-        <button type="button" class="faq-question">Как происходит оплата? <span>+</span></button>
-        <div class="faq-answer"><p>Предоплата 30% — старт работы, остаток — перед запуском. Смета фиксируется до старта и не растёт.</p></div>
-      </div>
-      <div class="faq-item">
-        <button type="button" class="faq-question">Получу ли я исходные файлы? <span>+</span></button>
-        <div class="faq-answer"><p>Да. Для сайтов на чистом коде: код и все макеты передаются вам, ежемесячной платы нет. Для графики отдаются рабочие файлы.</p></div>
-      </div>
-      <div class="faq-item">
-        <button type="button" class="faq-question">Есть ли пробный шаг до оплаты? <span>+</span></button>
-        <div class="faq-answer"><p>Да, по логотипу пришлю бесплатный набросок-концепцию направления до старта. Полный пакет с вариантами и правками начинается после предоплаты.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= КОНТАКТЫ ================= -->
-<section id="contacts">
-  <div class="container">
-    <div class="contact-box reveal">
-      <h2>Обсудим ваш проект</h2>
-      <p>Это короткая заявка. Уточняющие вопросы задам в переписке — так быстрее, чем длинная анкета на сайте.</p>
-      
-      <form id="contact-form" class="contact-form">
-        <div class="form-row">
-          <input type="text" id="name" placeholder="Ваше имя" required>
-          <select id="service" required>
-            <option value="" disabled selected>Выберите услугу</option>
-            <option value="Логотип и фирменный стиль">Логотип и фирменный стиль</option>
-            <option value="Сайты под ключ">Сайты под ключ</option>
-            <option value="Рекламные ролики">Рекламные ролики</option>
-            <option value="Другое">Другое</option>
-          </select>
+  <main>
+    <section id="hero" class="hero reveal">
+      <div class="container hero-content">
+        <h1>Официальные автомобили Dongfeng в Беларуси: гибриды, электрокары и коммерческий транспорт</h1>
+        <p class="hero-subtitle">Сеть автоцентров, кредит и лизинг в BYN, тест-драйв и гарантийное обслуживание.</p>
+        <p class="hero-promo">Акционные условия уточняйте у менеджера — данные не публикуются без подтверждения владельцем.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#models">Подобрать автомобиль</a>
+          <a class="btn btn-ghost" href="#contacts">Записаться на тест-драйв</a>
         </div>
-        
-        <textarea id="niche" placeholder="Чем занимаетесь и что хотите получить" required></textarea>
-        
-        <div class="form-row">
-          <select id="budget">
-            <option value="Не указан">Бюджет (не указан)</option>
-            <option value="до 500 BYN">до 500 BYN</option>
-            <option value="500–1000 BYN">500–1000 BYN</option>
-            <option value="1000–2000 BYN">1000–2000 BYN</option>
-            <option value="2000+ BYN">2000+ BYN</option>
-            <option value="Нужен расчёт">Нужен расчёт</option>
-          </select>
-          <!-- Заменено на textarea -->
-          <textarea id="comment" rows="2" placeholder="Ссылки на референсы и доп. детали"></textarea>
+        <div class="hero-advantages">
+          <div class="hero-advantage" tabindex="0" role="button" data-href="#finance">
+            <strong>Кредит и лизинг до 10 лет</strong>
+            <span>Ставки и платежи подтверждает менеджер</span>
+          </div>
+          <div class="hero-advantage" tabindex="0" role="button" data-href="#dealers">
+            <strong>Автоцентры по стране</strong>
+            <span>Минск и регионы Беларуси</span>
+          </div>
+          <div class="hero-advantage" tabindex="0" role="button" data-href="#service">
+            <strong>Гарантия и оригинальные запчасти</strong>
+            <span>Сервис и диагностика у официального дилера</span>
+          </div>
         </div>
-        
-        <button type="submit" class="btn">Отправить в Telegram</button>
-        <!-- Запасная кнопка копирования -->
-        <button type="button" id="copy-request" class="btn ghost" style="margin-top: 8px;">Скопировать текст заявки</button>
-      </form>
+      </div>
+    </section>
 
-      <div class="contact-links" style="margin-top: 24px; border-top: 1px solid var(--line); padding-top: 24px;">
-        <a class="btn accent" href="https://t.me/Yury_yurlov" target="_blank" rel="noopener">Telegram</a>
-        <a class="btn" href="mailto:yury.proai@gmail.com">Email</a>
-        <a class="btn" href="https://www.behance.net/08115b1a" target="_blank" rel="noopener">Behance</a>
-        <a class="btn" href="https://github.com/yuryproai-cpu" target="_blank" rel="noopener">GitHub</a>
+    <section id="models" class="section section-light reveal">
+      <div class="container">
+        <h2>Модели</h2>
+        <div class="filters" role="group" aria-label="Фильтр моделей">
+          <button class="filter-pill active" type="button" data-filter="all">Все</button>
+          <button class="filter-pill" type="button" data-filter="hybrid">Гибриды REEV</button>
+          <button class="filter-pill" type="button" data-filter="ev">Электромобили</button>
+          <button class="filter-pill" type="button" data-filter="suv">Кроссоверы</button>
+          <button class="filter-pill" type="button" data-filter="commercial">Коммерческие</button>
+          <button class="filter-pill" type="button" data-filter="pickup">Пикапы</button>
+        </div>
+        <div id="modelsGrid" class="model-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="finance" class="section section-dark reveal">
+      <div class="container">
+        <h2>Финансовые программы</h2>
+        <p class="section-lead">Ставки и платежи требуют подтверждения владельца. Оставьте заявку — менеджер подберёт программу.</p>
+        <div id="financeGrid" class="finance-grid"></div>
+      </div>
+    </section>
+
+    <section id="steps" class="section section-light reveal">
+      <div class="container">
+        <h2>Как купить</h2>
+        <ol class="steps">
+          <li><strong>Подбираете модель или оставляете заявку</strong><span>Изучите карточки и отфильтруйте подходящий класс.</span></li>
+          <li><strong>Менеджер присылает комплектацию, платёж и наличие</strong><span>Уточнит цены и финансовые условия по вашей заявке.</span></li>
+          <li><strong>Проходите тест-драйв в удобном автоцентре</strong><span>Согласуйте время и место.</span></li>
+          <li><strong>Оформляете кредит, лизинг или рассрочку и забираете автомобиль</strong><span>Финальные условия подтверждает менеджер.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="dealers" class="section section-dark reveal">
+      <div class="container">
+        <h2>Автоцентры</h2>
+        <div id="dealersGrid" class="dealer-grid"></div>
+      </div>
+    </section>
+
+    <section id="service" class="section section-light reveal">
+      <div class="container">
+        <h2>Сервис владельцам</h2>
+        <div class="service-grid">
+          <article class="service-card">
+            <svg aria-hidden="true"><use href="#icon-shield"/></svg>
+            <h3>Гарантия и продлённая гарантия</h3>
+            <p>Условия подтверждает официальный дилер.</p>
+            <button class="btn btn-small" type="button" data-service="Сервис">Оставить заявку</button>
+          </article>
+          <article class="service-card">
+            <svg aria-hidden="true"><use href="#icon-wrench"/></svg>
+            <h3>ТО и диагностика</h3>
+            <p>Регламент и стоимость работ подтверждает сервисный центр.</p>
+            <button class="btn btn-small" type="button" data-service="Сервис">Оставить заявку</button>
+          </article>
+          <article class="service-card">
+            <svg aria-hidden="true"><use href="#icon-parts"/></svg>
+            <h3>Оригинальные запчасти</h3>
+            <p>Наличие и сроки поставки уточняются индивидуально.</p>
+            <button class="btn btn-small" type="button" data-service="Сервис">Оставить заявку</button>
+          </article>
+          <article class="service-card">
+            <svg aria-hidden="true"><use href="#icon-body"/></svg>
+            <h3>Кузовной ремонт</h3>
+            <p>Оценка повреждений и сроки ремонта — по запросу.</p>
+            <button class="btn btn-small" type="button" data-service="Сервис">Оставить заявку</button>
+          </article>
+          <article class="service-card">
+            <svg aria-hidden="true"><use href="#icon-sparkle"/></svg>
+            <h3>Детейлинг</h3>
+            <p>Пакеты услуг и цены требуют подтверждения.</p>
+            <button class="btn btn-small" type="button" data-service="Сервис">Оставить заявку</button>
+          </article>
+          <article class="service-card">
+            <svg aria-hidden="true"><use href="#icon-star"/></svg>
+            <h3>Программа лояльности</h3>
+            <p>Условия будут описаны владельцем.</p>
+            <button class="btn btn-small" type="button" data-service="Сервис">Оставить заявку</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trust" class="section section-dark reveal">
+      <div class="container">
+        <h2>Доверие и новости</h2>
+        <div class="trust-grid">
+          <article class="trust-card" data-bg="trust-production">
+            <h3>Производство в Беларуси</h3>
+            <p>Forthing X5 EVO — последовательный гибрид белорусского производства.</p>
+          </article>
+          <article class="trust-card" data-bg="trust-winter">
+            <h3>Тест-драйвы зарубежных изданий</h3>
+            <p>Материалы и фото добавляет владелец.</p>
+          </article>
+          <article class="trust-card">
+            <h3>Победы Dongfeng в FIA CTCC</h3>
+            <p>Подтверждённые материалы подставит владелец.</p>
+          </article>
+        </div>
+        <div id="newsGrid" class="news-grid"></div>
+        <div class="socials" aria-label="Социальные сети">
+          <a href="#" aria-label="YouTube"><svg aria-hidden="true"><use href="#icon-youtube"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg aria-hidden="true"><use href="#icon-instagram"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg aria-hidden="true"><use href="#icon-tiktok"/></svg></a>
+          <a href="#" aria-label="Telegram"><svg aria-hidden="true"><use href="#icon-telegram"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-light reveal">
+      <div class="container">
+        <h2>Частые вопросы</h2>
+        <div id="faqList" class="faq-list"></div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section section-dark reveal">
+      <div class="container">
+        <h2>Заявка</h2>
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>Имя *<input id="name" name="name" type="text" autocomplete="name" required></label>
+          <label>Телефон *<input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+375 (__) ___-__-__" required></label>
+          <label>Модель *
+            <select id="model" name="model" required>
+              <option value="">Выберите модель</option>
+            </select>
+          </label>
+          <label>Автоцентр
+            <select id="center" name="center">
+              <option value="">Любой удобный</option>
+            </select>
+          </label>
+          <label>Тема заявки *
+            <select id="topic" name="topic" required>
+              <option value="">Выберите тему</option>
+              <option>Тест-драйв</option>
+              <option>Кредит или лизинг</option>
+              <option>Наличие и цена</option>
+              <option>Трейд-ин</option>
+              <option>Сервис</option>
+            </select>
+          </label>
+          <label>Канал ответа
+            <select id="channel" name="channel">
+              <option>Telegram</option>
+              <option>Viber</option>
+              <option>Телефон</option>
+              <option>Email</option>
+            </select>
+          </label>
+          <label>Комментарий<textarea id="comment" name="comment" rows="3" placeholder="Вопросы, удобное время, ссылки"></textarea></label>
+          <label class="checkbox-label">
+            <input id="consent" name="consent" type="checkbox" required>
+            <span>Согласен на обработку персональных данных. <a href="#" aria-label="Политика обработки персональных данных">Политика</a></span>
+          </label>
+          <div class="form-actions">
+            <button id="sendTelegram" class="btn btn-primary" type="button">Отправить в Telegram</button>
+            <button id="copyRequest" class="btn btn-ghost" type="button">Скопировать текст заявки</button>
+          </div>
+          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Телефоны</strong>
+        <p><a href="tel:+375445910000">+375 (44) 591-00-00</a></p>
+        <p><a href="tel:+375173451429">+375 17 345-14-29</a></p>
+      </div>
+      <div>
+        <strong>Головной автоцентр</strong>
+        <p>Минск, ул. Машиностроителей, 9</p>
+      </div>
+      <div>
+        <strong>Навигация</strong>
+        <p>
+          <a href="#models">Модели</a> · <a href="#finance">Финансы</a> ·
+          <a href="#dealers">Автоцентры</a> · <a href="#service">Сервис</a> ·
+          <a href="#trust">Новости</a>
+        </p>
+        <p>
+          <a href="#" aria-label="YouTube">YouTube</a> ·
+          <a href="#" aria-label="Instagram">Instagram</a> ·
+          <a href="#" aria-label="TikTok">TikTok</a> ·
+          <a href="#" aria-label="Telegram">Telegram</a>
+        </p>
+      </div>
+      <div>
+        <strong>Документы</strong>
+        <p>Юридическая строка: ожидается от владельца.</p>
+        <p><a href="#">Политика обработки персональных данных</a></p>
+        <p>© <span id="year"></span> Демонстрационный прототип.</p>
       </div>
     </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="container">© <span id="year"></span> Юрий Юрлов PRO.Ai · Все исходные файлы передаются заказчику</div>
-</footer>
-
-<script src="script.js" defer></script>
+  </footer>
 </body>
 </html>
